@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IsMarketUp/ismarketup",
+  "title": "IsMarketUp",
+  "description": "Today's crypto market and the IsMarketUp Climate, from ismarketup.com.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ismarketup.com",
+  "repository": {
+    "url": "https://github.com/IsMarketUp/ismarketup-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ismarketup.com/api/mcp"
+    }
+  ]
+}
