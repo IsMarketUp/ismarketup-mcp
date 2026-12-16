@@ -11,9 +11,43 @@ Server URL: `https://ismarketup.com/api/mcp` (Streamable HTTP, no authentication
 
 Both tools only read public data. They change nothing.
 
+| Tool | Input | Returns |
+| --- | --- | --- |
+| `get_market_today` | `lang`: `en` or `fr` (default `en`) | Bitcoin's move since midnight UTC, today's Climate, what moved the market |
+| `get_climate_history` | `days`: 1 to 90 (default 30) | The daily Climate, from -4 to +4 |
+
+Answers are cached for 10 minutes. The limit is 300 requests per minute per IP.
+
+## Example calls
+
+```json
+{ "name": "get_market_today", "arguments": { "lang": "en" } }
+```
+
+```json
+{ "name": "get_climate_history", "arguments": { "days": 30 } }
+```
+
 ## Add it to Claude
 
 In Claude, open Customize, then Connectors, then Add custom connector. Paste the server URL.
+
+## Other clients
+
+For clients that read a JSON config file:
+
+```json
+{
+  "mcpServers": {
+    "ismarketup": {
+      "type": "http",
+      "url": "https://ismarketup.com/api/mcp"
+    }
+  }
+}
+```
+
+The same data is also available over plain HTTP. The daily Climate is at https://ismarketup.com/api/climate, with JSON and CSV history.
 
 ## Example prompts
 
