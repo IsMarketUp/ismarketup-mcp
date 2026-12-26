@@ -1,5 +1,7 @@
 # IsMarketUp MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ismarketup-ismarketup-mcp-f9bf655d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ismarketup-ismarketup-mcp-f9bf655d)
+
 IsMarketUp reads the crypto market three times a day and explains it simply. This server lets AI assistants use the same data. It is free and needs no account.
 
 Server URL: `https://ismarketup.com/api/mcp` (Streamable HTTP, no authentication).
